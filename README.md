@@ -31,10 +31,16 @@ For WalletConnect support (mobile and QR code connections):
 pnpm add @trustwallet/connect-walletconnect
 ```
 
-EIP155 peer dependencies (if not already installed):
+Install React Query v5 for the EIP155, Solana, and Bitcoin React packages:
 
 ```sh
-pnpm add @tanstack/react-query viem
+pnpm add @tanstack/react-query@^5
+```
+
+For EIP155, also install viem v2:
+
+```sh
+pnpm add viem@^2
 ```
 
 ---
